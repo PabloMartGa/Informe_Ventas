@@ -1,0 +1,382 @@
+{
+  "ventas": [
+    {
+      "id": 1,
+      "fecha": "2026-12-05T16:00:00",
+      "cliente": "Elena Ortiz",
+      "producto": "Portátil HP ProBook 450",
+      "categoria": "Portátiles",
+      "unidades": 2,
+      "precioUnitario": 689.5
+    },
+    {
+      "id": 2,
+      "fecha": "2026-12-07T16:15:00",
+      "cliente": "Ana Torres",
+      "producto": "SSD NVMe 1 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 4,
+      "precioUnitario": 74.9
+    },
+    {
+      "id": 3,
+      "fecha": "2026-12-10T19:15:00",
+      "cliente": "Javier Prieto",
+      "producto": "Disco duro externo 2 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 3,
+      "precioUnitario": 69.0
+    },
+    {
+      "id": 4,
+      "fecha": "2026-12-11T19:45:00",
+      "cliente": "Luis Martín",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 5,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 5,
+      "fecha": "2026-12-30T11:30:00",
+      "cliente": "Taller Ruiz",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 3,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 6,
+      "fecha": "2026-12-30T14:15:00",
+      "cliente": "Hugo Serrano",
+      "producto": "Webcam HD con micrófono",
+      "categoria": "Periféricos",
+      "unidades": 8,
+      "precioUnitario": 39.9
+    },
+    {
+      "id": 7,
+      "fecha": "2026-12-31T23:59:00",
+      "cliente": "Ana Torres",
+      "producto": "Teclado mecánico inalámbrico",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 119.99
+    },
+    {
+      "id": 8,
+      "fecha": "2027-01-01T00:00:00",
+      "cliente": "Taller Ruiz",
+      "producto": "SSD NVMe 1 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 3,
+      "precioUnitario": 74.9
+    },
+    {
+      "id": 9,
+      "fecha": "2027-01-02T16:00:00",
+      "cliente": "Elena Ortiz",
+      "producto": "Teclado mecánico inalámbrico",
+      "categoria": "Periféricos",
+      "unidades": 7,
+      "precioUnitario": 119.99
+    },
+    {
+      "id": 10,
+      "fecha": "2027-01-02T18:00:00",
+      "cliente": "Ana Torres",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 8,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 11,
+      "fecha": "2027-01-03T11:00:00",
+      "cliente": "Colegio San Isidro",
+      "producto": "Cable de red Cat6 (5 m)",
+      "categoria": "Redes",
+      "unidades": 4,
+      "precioUnitario": 6.9
+    },
+    {
+      "id": 12,
+      "fecha": "2027-01-04T17:30:00",
+      "cliente": "Hugo Serrano",
+      "producto": "SSD NVMe 1 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 4,
+      "precioUnitario": 74.9
+    },
+    {
+      "id": 13,
+      "fecha": "2027-01-06T09:00:00",
+      "cliente": "Pablo Navarro",
+      "producto": "Memoria USB 64 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 5,
+      "precioUnitario": 8.5
+    },
+    {
+      "id": 14,
+      "fecha": "2027-01-06T15:45:00",
+      "cliente": "Marta Vidal",
+      "producto": "Disco duro externo 2 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 5,
+      "precioUnitario": 69.0
+    },
+    {
+      "id": 15,
+      "fecha": "2027-01-07T19:15:00",
+      "cliente": "Javier Prieto",
+      "producto": "Tarjeta microSD 128 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 3,
+      "precioUnitario": 15.75
+    },
+    {
+      "id": 16,
+      "fecha": "2027-01-08T10:00:00",
+      "cliente": "Luis Martín",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 7,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 17,
+      "fecha": "2027-01-09T10:15:00",
+      "cliente": "Academia Nova",
+      "producto": "Teclado mecánico inalámbrico",
+      "categoria": "Periféricos",
+      "unidades": 3,
+      "precioUnitario": 119.99
+    },
+    {
+      "id": 18,
+      "fecha": "2027-01-09T12:00:00",
+      "cliente": "Pablo Navarro",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 19,
+      "fecha": "2027-01-09T17:45:00",
+      "cliente": "Colegio San Isidro",
+      "producto": "Portátil ASUS VivoBook 16",
+      "categoria": "Portátiles",
+      "unidades": 1,
+      "precioUnitario": 519.0
+    },
+    {
+      "id": 20,
+      "fecha": "2027-01-12T16:15:00",
+      "cliente": "Hugo Serrano",
+      "producto": "Router Wi-Fi 6",
+      "categoria": "Redes",
+      "unidades": 5,
+      "precioUnitario": 89.0
+    },
+    {
+      "id": 21,
+      "fecha": "2027-01-14T16:30:00",
+      "cliente": "Colegio San Isidro",
+      "producto": "Webcam HD con micrófono",
+      "categoria": "Periféricos",
+      "unidades": 8,
+      "precioUnitario": 39.9
+    },
+    {
+      "id": 22,
+      "fecha": "2027-01-14T18:00:00",
+      "cliente": "Luis Martín",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 23,
+      "fecha": "2027-01-15T11:15:00",
+      "cliente": "Javier Prieto",
+      "producto": "Switch 8 puertos Gigabit",
+      "categoria": "Redes",
+      "unidades": 5,
+      "precioUnitario": 32.5
+    },
+    {
+      "id": 24,
+      "fecha": "2027-01-18T09:10:00",
+      "cliente": "Colegio San Isidro",
+      "producto": "Switch 8 puertos Gigabit",
+      "categoria": "Redes",
+      "unidades": 5,
+      "precioUnitario": 32.5
+    },
+    {
+      "id": 25,
+      "fecha": "2027-01-18T18:15:00",
+      "cliente": "Gestoría Delgado",
+      "producto": "Ratón inalámbrico ergonómico",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 24.95
+    },
+    {
+      "id": 26,
+      "fecha": "2027-01-20T11:45:00",
+      "cliente": "Hugo Serrano",
+      "producto": "Webcam HD con micrófono",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 39.9
+    },
+    {
+      "id": 27,
+      "fecha": "2027-01-20T12:15:00",
+      "cliente": "Elena Ortiz",
+      "producto": "Tarjeta microSD 128 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 2,
+      "precioUnitario": 15.75
+    },
+    {
+      "id": 28,
+      "fecha": "2027-01-21T15:15:00",
+      "cliente": "Elena Ortiz",
+      "producto": "Disco duro externo 2 TB",
+      "categoria": "Almacenamiento",
+      "unidades": 7,
+      "precioUnitario": 69.0
+    },
+    {
+      "id": 29,
+      "fecha": "2027-01-25T19:10:00",
+      "cliente": "Academia Nova",
+      "producto": "Teclado mecánico inalámbrico",
+      "categoria": "Periféricos",
+      "unidades": 5,
+      "precioUnitario": 119.99
+    },
+    {
+      "id": 30,
+      "fecha": "2027-01-26T13:00:00",
+      "cliente": "Javier Prieto",
+      "producto": "Webcam HD con micrófono",
+      "categoria": "Periféricos",
+      "unidades": 4,
+      "precioUnitario": 39.9
+    },
+    {
+      "id": 31,
+      "fecha": "2027-01-27T13:45:00",
+      "cliente": "Marta Vidal",
+      "producto": "Switch 8 puertos Gigabit",
+      "categoria": "Redes",
+      "unidades": 4,
+      "precioUnitario": 32.5
+    },
+    {
+      "id": 32,
+      "fecha": "2027-01-27T19:45:00",
+      "cliente": "Academia Nova",
+      "producto": "Adaptador Wi-Fi USB",
+      "categoria": "Redes",
+      "unidades": 2,
+      "precioUnitario": 18.25
+    },
+    {
+      "id": 33,
+      "fecha": "2027-01-29T18:10:00",
+      "cliente": "Taller Ruiz",
+      "producto": "Memoria USB 64 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 5,
+      "precioUnitario": 8.5
+    },
+    {
+      "id": 34,
+      "fecha": "2027-01-30T16:15:00",
+      "cliente": "Javier Prieto",
+      "producto": "Teclado mecánico inalámbrico",
+      "categoria": "Periféricos",
+      "unidades": 8,
+      "precioUnitario": 119.99
+    },
+    {
+      "id": 35,
+      "fecha": "2027-01-31T18:30:00",
+      "cliente": "Academia Nova",
+      "producto": "Router Wi-Fi 6",
+      "categoria": "Redes",
+      "unidades": 4,
+      "precioUnitario": 89.0
+    },
+    {
+      "id": 36,
+      "fecha": "2027-02-01T00:00:00",
+      "cliente": "Clara Gómez",
+      "producto": "Portátil Acer Aspire 15",
+      "categoria": "Portátiles",
+      "unidades": 1,
+      "precioUnitario": 549.0
+    },
+    {
+      "id": 37,
+      "fecha": "2027-02-03T15:10:00",
+      "cliente": "Elena Ortiz",
+      "producto": "Memoria USB 64 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 7,
+      "precioUnitario": 8.5
+    },
+    {
+      "id": 38,
+      "fecha": "2027-02-04T12:10:00",
+      "cliente": "Hugo Serrano",
+      "producto": "Router Wi-Fi 6",
+      "categoria": "Redes",
+      "unidades": 3,
+      "precioUnitario": 89.0
+    },
+    {
+      "id": 39,
+      "fecha": "2027-02-08T15:10:00",
+      "cliente": "Taller Ruiz",
+      "producto": "Monitor 24\" Full HD",
+      "categoria": "Periféricos",
+      "unidades": 2,
+      "precioUnitario": 139.0
+    },
+    {
+      "id": 40,
+      "fecha": "2027-02-16T16:10:00",
+      "cliente": "Pablo Navarro",
+      "producto": "Ratón inalámbrico ergonómico",
+      "categoria": "Periféricos",
+      "unidades": 5,
+      "precioUnitario": 24.95
+    },
+    {
+      "id": 41,
+      "fecha": "2027-02-17T13:10:00",
+      "cliente": "Ana Torres",
+      "producto": "Ratón inalámbrico ergonómico",
+      "categoria": "Periféricos",
+      "unidades": 1,
+      "precioUnitario": 24.95
+    },
+    {
+      "id": 42,
+      "fecha": "2027-02-25T18:45:00",
+      "cliente": "Javier Prieto",
+      "producto": "Tarjeta microSD 128 GB",
+      "categoria": "Almacenamiento",
+      "unidades": 1,
+      "precioUnitario": 15.75
+    }
+  ]
+}
