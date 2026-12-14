@@ -82,7 +82,7 @@ class _InventoryReportScreenState extends State<InventoryReportScreen> {
           ),
           Expanded(
             child: ReportPreview(
-              build: _layout,
+              built: _layout,
               fileName: 'informe_inventario.pdf',
               semanticLabel: 'Vista previa del informe de inventario en PDF',
             ),

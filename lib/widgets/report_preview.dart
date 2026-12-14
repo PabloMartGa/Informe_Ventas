@@ -9,18 +9,18 @@ import 'package:printing/printing.dart';
 class ReportPreview extends StatelessWidget {
   const ReportPreview({
     super.key,
-    required this.build,
+    required this.built,
     required this.fileName,
     required this.semanticLabel,
   });
 
-  final LayoutCallback build;
+  final LayoutCallback built;
   final String fileName;
   final String semanticLabel;
 
   Future<void> _print(BuildContext context) async {
     try {
-      await Printing.layoutPdf(onLayout: build, name: fileName);
+      await Printing.layoutPdf(onLayout: built, name: fileName);
     } catch (e) {
       if (context.mounted) _showError(context, 'No se pudo imprimir: $e');
     }
@@ -28,7 +28,7 @@ class ReportPreview extends StatelessWidget {
 
   Future<void> _saveOrShare(BuildContext context) async {
     try {
-      final bytes = await build(PdfPageFormat.a4);
+      final bytes = await built(PdfPageFormat.a4);
       await Printing.sharePdf(bytes: bytes, filename: fileName);
     } catch (e) {
       if (context.mounted) _showError(context, 'No se pudo guardar o compartir: $e');
@@ -73,7 +73,7 @@ class ReportPreview extends StatelessWidget {
           child: Semantics(
             label: semanticLabel,
             child: PdfPreview(
-              build: build,
+              build: built,
               useActions: false,
               canChangePageFormat: false,
               canChangeOrientation: false,

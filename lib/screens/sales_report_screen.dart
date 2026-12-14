@@ -174,7 +174,7 @@ class _SalesReportBodyState extends State<_SalesReportBody> {
         ),
         Expanded(
           child: ReportPreview(
-            build: _layout,
+            built: _layout,
             fileName: 'informe_ventas.pdf',
             semanticLabel: 'Vista previa del informe de ventas en PDF',
           ),
